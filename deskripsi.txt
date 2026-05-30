@@ -1,0 +1,40 @@
+Pembuatan Website Company Profile Coffeeshop (React)
+ 
+
+Halo, saya sedang mencari freelancer untuk membuat website sederhana dan modern untuk company profile coffeeshop.
+
+Tujuan website ini adalah untuk menampilkan branding coffeeshop, menu, suasana tempat, serta informasi kontak dan lokasi agar terlihat lebih profesional dan menarik untuk customer baru.
+
+Scope pekerjaan:
+
+Membuat website responsive (mobile & desktop)
+Landing page modern dan clean
+Section yang dibutuhkan:
+Hero / Banner
+Tentang Coffeeshop
+Menu Unggulan
+Gallery / Foto Tempat
+Testimoni / Review
+Lokasi & Contact
+Footer
+Integrasi WhatsApp button
+Animasi ringan agar website lebih menarik
+SEO basic
+Deploy website
+Teknologi yang diutamakan:
+
+React.js
+Tailwind CSS (lebih disukai)
+Vite / Next.js diperbolehkan
+Design:
+
+Tema cozy, warm, modern coffeeshop
+Tampilan clean dan estetik
+Referensi style akan diberikan setelah diskusi
+Deliverables:
+
+Source code lengkap
+Website siap deploy
+Revisi minor jika diperlukan
+
+Silakan lampirkan portfolio website/company profile yang pernah dibuat sebelumnya.

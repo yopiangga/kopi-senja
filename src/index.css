@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream text-coffee-800 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .container-px {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-coffee-700 px-7 py-3 text-sm font-medium text-cream shadow-lg shadow-coffee-900/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-coffee-800 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-coffee-400 focus:ring-offset-2;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-coffee-300 px-7 py-3 text-sm font-medium text-coffee-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-coffee-500 hover:bg-coffee-50;
+  }
+  .section-eyebrow {
+    @apply mb-3 inline-block text-xs font-semibold uppercase tracking-[0.25em] text-coffee-500;
+  }
+  .section-title {
+    @apply font-serif text-3xl font-semibold leading-tight text-espresso sm:text-4xl;
+  }
+}
+
+/* Scroll-reveal: hidden until .is-visible is added by the IntersectionObserver hook */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s ease-out,
+    transform 0.7s ease-out;
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
